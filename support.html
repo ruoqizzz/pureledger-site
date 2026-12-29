@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持与帮助 · Support — 识账 LedgerAI</title>
+  <style>
+    :root { --bg:#F7F7F5; --card:#FFFFFF; --text:#1C1C1E; --muted:#636366; --accent:#2F6F5E; --border:#E5E5EA; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0E0F10; --card:#181A1C; --text:#F5F5F7; --muted:#98989D; --accent:#4BA088; --border:#2C2C2E; }
+    }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    main { max-width:740px; margin:0 auto; padding:40px 20px 72px; }
+    a { color:var(--accent); text-decoration:none; }
+    h1 { font-size:28px; margin:8px 0 4px; }
+    .meta { color:var(--muted); font-size:13px; margin-bottom:24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px 24px; margin-bottom:16px; }
+    h2 { font-size:17px; margin:0 0 8px; }
+    p, li { color:var(--muted); font-size:15px; }
+    ul { padding-left:20px; margin:6px 0 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./index.html">← 返回首页 / Home</a></p>
+    <h1>技术支持与常见问题 / Support</h1>
+    <div class="meta">识账 · LedgerAI (iOS / iPadOS)</div>
+
+    <div class="card">
+      <h2>常见问题 / FAQ</h2>
+      <ul>
+        <li><strong>如何导入陌生银行的 CSV / Excel 账单？</strong><br>前往「更多 → 导入账单文件」选择文件。若系统未能自动识别列结构，或识别列有偏差，点击「列不对？手动指定列」选定日期列与金额列即可；开启「记住此银行表头模板」后，下次导入同格式账单自动套用。</li>
+        <li><strong>导入后发现某批 PDF 正负号反了或账目重复？</strong><br>导入预览页支持单笔或一键翻转正负号；导入完成后也可随时点击底部「撤销」，或在「统计 → 体检」中一键去重、修正退款，或按导入来源单独清空该批流水重新导入。</li>
+        <li><strong>如何与家人/伴侣共享账本？</strong><br>点击顶部账本名称进入「管理账本与共享」，即可通过 Apple 原生 iCloud 共享发送邀请链接，支持设置为「仅查看」或「可共同编辑」。</li>
+        <li><strong>换手机如何迁移数据？</strong><br>登录同一 Apple ID 并开启 iCloud 即可自动同步；也可以在「更多 → 云端备份恢复」导出离线 JSON 完整快照或标准 CSV 表格。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>反馈与支持 / Contact Support</h2>
+      <p>如果你遇到了未支持的银行账单格式，可在导入预览页点击「导出脱敏样本」（会自动隐藏真实金额、卡号与商户隐私，仅保留表头与结构），通过 GitHub Issues 或支持邮箱反馈给我们，我们会尽快跟进适配。</p>
+      <p>For bug reports, bank format requests, or privacy questions, please open an issue on our project repository or contact the developer via the App Store support link.</p>
+    </div>
+  </main>
+</body>
+</html>
